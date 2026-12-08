@@ -3,7 +3,6 @@ import math
 
 class Ex3:
     def __init__(self):
-        self.dict = {}
         self.map = []
 
     def read_map_from(self,f):
